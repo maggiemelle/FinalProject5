@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Just Keep Swimming</title>
+		<link rel="stylesheet" href="assets/css/styles.css">
+	</head>
+
+<body>
+	<main class="container"> 
+		<div class="story-spacing"></div>
+		<p>
+			They begin their journey to find the EAC. After an encounter with some jellyfish, they get bumped around the ocean. 
+			They get knocked out, and wake up somewhere unexpected. 
+		</p>
+	
+		<div class="image">
+			<img src="./assets/img/turtles.png" id="turtles" alt="turtles swimming">
+		</div>
+
+		<div style="height:100px"></div>
+
+		<p>
+			Marlin and Dory wake up on the shell of a turtle named Crush. 
+			They ask him where the EAC is. 
+			Crush tells them they are on it.
+			<br>
+
+		</p>
+
+		<p>
+				<div class="instructions">
+						Click anywhere on the page to ride the EAC with Crush.
+				</div>
+
+
+			<script>
+			let rotation = 0;
+			// add a click listener to the whole document
+			document.addEventListener("click", function () {
+			// variables to store random min/max values
+			let min = 10;
+			let max = 40;
+			// update rotation
+			rotation += Math.floor(Math.random() * (max - min + 1)) + min;
+			// apply rotation
+			document.body.style.transform = `rotate(${rotation}deg)`;
+			});
+			</script>
+		</p>
+
+		<div style="height: 100px"></div>
+
+		<div class="image">
+			<img src="./assets/img/bluewhale.png" alt="blue whale" style="margin-left: 0">
+		</div>
+
+		<p>
+			The EAC takes Marlin and Dory to the open ocean waters just outside Sydney, Australia.
+			In the harbour waters, Dory asks a giant blue whale for directions. 
+			Then the blue whale unexpectedly swallows them and uses his blowhole to shoot them out onto the harbour.
+			Here they meet Nigel who is a pelican. 
+
+			<div class="image">
+				<img src="./assets/img/nigel.png">
+			</div>
+			Nigel tells them that he knows where 42 Wallaby Way is, and he offers them a ride.
+
+			<div style="height: 100px">
+
+			</div>
+				
+
+			<div class="instructions" style="float: right;">
+					<a href="reunite.html">
+						Click here to get a ride from Nigel.
+					</a>
+
+			</div>
+
+			</p>
+
+
+			<script src="./assets/js/main.js"></script>
+
+		</main>
+
+
+	
+</body>
+
+
+
+</html>
